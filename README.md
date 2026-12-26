@@ -15,8 +15,8 @@ A taxa geral de faltas foi de 10,6% (95 de 900 reservas), concentrando-se em res
 
 ## 3. Hipóteses que podem justificar as faltas
 
-| Hipótese | Resultado | O que os dados mostram | 
-| :--- | :--- | :---   |
+| Hipótese | Resultado | O que os dados mostram |
+| :--- | :--- | :-- |
 | Reservas com maior antecedência têm mais falta que as de 0–4 dias | ✅ Confirmada | 4,3% (0–4 dias), 17,9% (5–10) e 57,4% (11–14) |
 | As faltas se concentram em certos horários | ❌ Descartada | Pouca diferença: de 8,9% (manhã) a 11,5% (noite) |
 | Quem não recebe lembrete falta mais | ✅ Confirmada | 18,1% sem lembrete e 5,7% com lembrete |
@@ -40,7 +40,9 @@ A taxa geral de faltas foi de 10,6% (95 de 900 reservas), concentrando-se em res
 <p align="center">
 <img width="573" height="319" alt="image" src="https://github.com/user-attachments/assets/b3a096eb-1820-478b-b707-1b5d9e2c87d5" />
 
-<img width="572" height="325" alt="image" src="https://github.com/user-attachments/assets/6991f5a0-af1b-4426-9949-9dbed950d167" />
+<img width="568" height="339" alt="image" src="https://github.com/user-attachments/assets/d7db3b31-4c55-4c98-a742-d4f1cf2eb57e" />
+
+
 </p>
 <img width="484" height="316" alt="image" src="https://github.com/user-attachments/assets/db569456-c725-4020-943d-5d5403ed075e" /> <img width="484" height="314" alt="image" src="https://github.com/user-attachments/assets/910bd48d-433f-4310-a96e-c53f8703d1e9" />
 
